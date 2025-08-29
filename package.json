@@ -1,0 +1,29 @@
+{
+  "name": "ai-finance-tracker",
+  "version": "1.0.0",
+  "description": "AI-powered personal finance tracker with real-time analytics",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm run dev",
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "build": "cd frontend && npm run build",
+    "start": "cd backend && npm start",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "finance",
+    "ai",
+    "expense-tracker",
+    "react",
+    "nodejs",
+    "mongodb",
+    "openai"
+  ],
+  "author": "AI Finance Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+} 
