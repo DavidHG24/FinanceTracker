@@ -8,8 +8,6 @@ node_modules/
 .env.development.local
 .env.test.local
 .env.production.local
-backend/.env
-backend/config.env
 
 # Build outputs
 dist/
@@ -18,8 +16,6 @@ build/
 */build/
 
 # Logs
-logs
-*.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
@@ -62,6 +58,9 @@ jspm_packages/
 # Yarn Integrity file
 .yarn-integrity
 
+# dotenv environment variables file
+.env.test
+
 # parcel-bundler cache (https://parceljs.org/)
 .cache
 .parcel-cache
@@ -71,6 +70,7 @@ jspm_packages/
 
 # Nuxt.js build / generate output
 .nuxt
+dist
 
 # Gatsby files
 .cache/
@@ -100,13 +100,14 @@ temp/
 ehthumbs.db
 Thumbs.db
 
-# Uploads directory (user uploaded files)
+# Uploads directory
 backend/uploads/
 
 # Database files
 *.db
 *.sqlite
+*.sqlite3
 
-# Package lock files (optional - you might want to keep them)
-# package-lock.json
-# yarn.lock
+# Backup files
+*.bak
+*.backup
